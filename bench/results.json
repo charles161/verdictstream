@@ -1,0 +1,115 @@
+{
+  "measured_at": "2026-12-12T05:00:02Z",
+  "corpus": {
+    "pages": 500,
+    "clauses": 1960,
+    "pdf_bytes": 862446,
+    "pdf_range_206_verified": true
+  },
+  "bundle": {
+    "html_gz_kb": 0.45,
+    "app_js_gz_kb": 10.08,
+    "react_vendor_js_gz_kb": 67.34,
+    "initial_js_total_gz_kb": 77.42,
+    "worker_tile_gz_kb": 2.42,
+    "worker_search_gz_kb": 1.02,
+    "css_gz_kb": 3.74,
+    "total_initial_transfer_gz_kb": 81.61,
+    "files": {
+      "index-CkE65TK3.js": {
+        "raw_kb": 29.63,
+        "gzip_kb": 10.08
+      },
+      "pageTile.worker--WHTsiwi.js": {
+        "raw_kb": 6.0,
+        "gzip_kb": 2.42
+      },
+      "react-vendor-Bg9W9dCp.js": {
+        "raw_kb": 217.94,
+        "gzip_kb": 67.34
+      },
+      "search.worker-CXQIXAj7.js": {
+        "raw_kb": 2.12,
+        "gzip_kb": 1.02
+      },
+      "style-C8-E-2t2.css": {
+        "raw_kb": 15.68,
+        "gzip_kb": 3.74
+      }
+    }
+  },
+  "go_hybrid_rrf": {
+    "search_500p_mean_ms": 1.025,
+    "search_10000p_mean_ms": 0.729,
+    "search_10000p_p50_ms": 1.15,
+    "search_10000p_p95_ms": 1.54,
+    "indexed_clauses_10000p": 39200
+  },
+  "cold_load_desktop": {
+    "ttfb_ms": 6.9,
+    "lcp_ms": 368,
+    "page1_canvas_visible_ms": 229.33,
+    "cls": 0,
+    "initial_dom_nodes": 199,
+    "initial_mounted_pages": 2,
+    "desktop_overflow_px": 0
+  },
+  "scroll_500_pages": {
+    "sustained_fps": 60,
+    "p95_frame_ms": 16.7,
+    "max_dom_nodes": 209,
+    "max_mounted_pages": 4,
+    "cls_after_500p_scroll": 0,
+    "peak_js_heap_mb": 4.24,
+    "lru_cache": {
+      "entries": 15,
+      "maxEntries": 24,
+      "bytes": 43958560,
+      "maxBytes": 44040192,
+      "hits": 32,
+      "misses": 1156,
+      "evictions": 181
+    },
+    "worker_tile_render_p50_ms": 19.8,
+    "worker_tile_render_p95_ms": 52.4,
+    "worker_tile_render_samples": 196,
+    "lru_cache_hit_p50_ms": 0.0,
+    "lru_cache_hit_p95_ms": 0.1
+  },
+  "worker_client_search_500p_ms": 6.0,
+  "sse_and_optimistic_review": {
+    "sse_ttft_ms": 14.1,
+    "sse_token_to_bbox_p50_ms": 6.0,
+    "sse_token_to_bbox_p95_ms": 13.5,
+    "citation_jump_paint_p50_ms": 9.7,
+    "citation_jump_target": {
+      "citationId": "cit-1-CL-0444-2",
+      "clauseId": "CL-0444-2",
+      "width": 623,
+      "height": 165,
+      "inViewport": true,
+      "activePage": 444
+    },
+    "inp_p50_ms": 24.0,
+    "inp_p95_ms": 40.0,
+    "inp_samples": 8,
+    "final_cls": 0,
+    "long_tasks_count": 1,
+    "max_long_task_ms": 89,
+    "optimistic_500_rollback_verified": true,
+    "optimistic_409_conflict_rollback_verified": true,
+    "retry_recovery_verified": true
+  },
+  "mobile_390x844": {
+    "overflow_px": 0,
+    "cls": 0,
+    "mounted_pages": 3
+  },
+  "screenshots": {
+    "desktop": "bench/desktop.png",
+    "desktop_citation_jump": "bench/desktop_citation_jump.png",
+    "mobile": "bench/mobile.png"
+  },
+  "console_errors": 0,
+  "page_errors": 0
+}

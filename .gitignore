@@ -1,0 +1,10 @@
+bin/
+web/node_modules/
+web/dist/
+*.log
+.DS_Store
+__pycache__/
+*.pyc
+corpus/case_500p.pdf
+corpus/clauses.json
+corpus/manifest.json
